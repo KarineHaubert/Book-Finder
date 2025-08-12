@@ -14,20 +14,19 @@ Aplicativo Flutter para busca de livros, utilizando a **API do Google Books** co
 - [Configuração do Ambiente](#configuração-do-ambiente)
 - [Estrutura do Projeto](#estrutura-do-projeto)
 - [Testes](#testes)
-- [Roadmap](#roadmap)
 - [Créditos](#créditos)
 - [Licença](#licença)
 
 ---
 
-## 📖 Visão Geral
+<h2 id="visao-geral">📖 Visão Geral</h2>
 
 O **Search Book G2** é um aplicativo que permite pesquisar livros, visualizar detalhes e gerenciar favoritos de forma simples e rápida.  
 Foi desenvolvido com foco em **Clean Architecture** e **MVVM**, separando as camadas de apresentação, domínio e dados, visando escalabilidade e manutenção fácil.
 
 ---
 
-## 🔄 Como Funciona
+<h2 id="como-funciona">🔄 Como Funciona</h2>
 
 1. O usuário insere um termo de busca.  
 2. O aplicativo envia a requisição para a **API do Google Books**.  
@@ -37,7 +36,7 @@ Foi desenvolvido com foco em **Clean Architecture** e **MVVM**, separando as cam
 
 ---
 
-## 🏛 Arquitetura
+<h2 id="arquietura">🏛 Arquitetura</h2>
 
 **Padrão:** Clean Architecture + MVVM  
 **Camadas:**
@@ -52,7 +51,7 @@ Foi desenvolvido com foco em **Clean Architecture** e **MVVM**, separando as cam
 
 ---
 
-## 🛠 Stack Tecnológico
+<h2 id="stack-tecnológico">🛠 Stack Tecnológico</h2>
 
 ### Principais dependências
 - **Flutter SDK:** 3.8.1
@@ -69,7 +68,7 @@ Foi desenvolvido com foco em **Clean Architecture** e **MVVM**, separando as cam
 
 ---
 
-## ✨ Funcionalidades
+<h2 id="funcionalidades">✨ Funcionalidades</h2>
 
 - 🔍 Busca de livros com integração à API do Google Books
 - 📌 Marcar e gerenciar livros favoritos
@@ -79,7 +78,7 @@ Foi desenvolvido com foco em **Clean Architecture** e **MVVM**, separando as cam
 
 ---
 
-## 🖼 Screenshots
+<h2 id="screenshots">🖼 Screenshots</h2>
 
 ![Inicio](docs/screenshots/home.png)
 ![Busca](docs/screenshots/search.png)
@@ -90,7 +89,7 @@ Foi desenvolvido com foco em **Clean Architecture** e **MVVM**, separando as cam
 
 ---
 
-## ⚙️ Configuração do Ambiente
+<h2 id="configuração-do-ambiente">⚙️ Configuração do Ambiente</h2>
 
 ### Pré-requisitos
 - Flutter SDK instalado (`flutter --version`)
@@ -105,7 +104,7 @@ flutter pub get
 
 ---
 
-## 📂 Estrutura do Projeto
+<h2 id="estrutura-do-projeto">📂 Estrutura do Projeto</h2>
 
 ```
 lib/
@@ -132,7 +131,7 @@ test/
 
 ---
 
-## 🧪 Testes
+<h2 id="testes">🧪 Testes</h2>
 
 ```bash
 flutter test
@@ -144,12 +143,12 @@ flutter test
 
 ---
 
-## 👨‍🎓 Créditos
+<h2 id="créditos">👨‍🎓 Créditos</h2>
 
 Desenvolvido por **Karine Haubert Cagliari** como parte do Trabalho da Matéria de Flutter do curso de **Ciência da Computação**, na instituição **Atitus Educação**.
 
 ---
 
-## 📄 Licença
+<h2 id="licença">📄 Licença</h2>
 
 Este projeto foi desenvolvido para fins acadêmicos e não possui fins comerciais.
